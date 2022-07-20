@@ -9,6 +9,23 @@
 
 ## Визуальное отображение
 ![image](https://user-images.githubusercontent.com/94630637/180085780-07d37676-3ded-4fe4-9d05-117ac4cbd1df.png)
+![image](https://user-images.githubusercontent.com/94630637/180086385-dd3ccc2a-41d5-4781-8fd8-b4ef4dda8604.png)
+![image](https://user-images.githubusercontent.com/94630637/180086446-70fbd3aa-90a9-4338-b61f-1efafcf06342.png)
+...............
+![image](https://user-images.githubusercontent.com/94630637/180086503-c74eb567-5498-4e20-a059-c889d33a1c9f.png)
+...............
+![image](https://user-images.githubusercontent.com/94630637/180086551-7574847f-08d9-46d3-8468-bea1ccc42f76.png)
+...............
+![image](https://user-images.githubusercontent.com/94630637/180086650-e59dfc05-12a3-4aaf-9169-77e4052601b9.png)
+...............
+![image](https://user-images.githubusercontent.com/94630637/180086697-a348b309-58a6-4317-b953-2e5b3c684c46.png)
+...............
+![image](https://user-images.githubusercontent.com/94630637/180086796-25fad979-6bf8-4819-9cc6-3247e956b454.png)
+...............
+![image](https://user-images.githubusercontent.com/94630637/180086880-2b1a3fb7-6178-4d22-ad62-471912443233.png)
+...............
+![image](https://user-images.githubusercontent.com/94630637/180086956-ba114f7c-08fa-425a-8f5a-21f45c901bcc.png)
+
 
 
 ## Реализация пирамидальной сортировки на Java
