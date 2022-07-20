@@ -1,6 +1,6 @@
-### Реализация на Java
+## ### Реализация пирамидальной сортировки на Java
 
-// Реализация пирамидальной сортировки на Java
+
 public class HeapSort
 {
     public void sort(int arr[])
